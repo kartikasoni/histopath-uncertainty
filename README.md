@@ -28,17 +28,6 @@ Outputs go to `results/`: `metrics.json`, `reliability.png`, `gradcam.png`, `mod
 | `metrics.py` | Accuracy, macro F1, macro AUC, ECE, reliability curve, selective accuracy |
 | `train.py` | Training, temperature scaling, MC-dropout, Grad-CAM, figures |
 
-## My results
-
-> Fill this in from your own run of `results/metrics.json`. Do not submit numbers you did not produce.
-
-| Setting | Accuracy | Macro AUC | ECE |
-|---|---|---|---|
-| Uncalibrated | | | |
-| Temperature scaled | | | |
-| MC-dropout | | | |
-
-Selective accuracy (keep the most confident fraction): ...
 
 ## Limitations (be honest about these in your application)
 
